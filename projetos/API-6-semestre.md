@@ -628,8 +628,8 @@ Foi o projeto em que tive mais responsabilidade: além de desenvolver, fui Scrum
 |-------------|---------------------|-----------|
 | Liderança | Como Scrum Master, o time tinha disponibilidade e níveis de experiência diferentes | Organizei o trabalho em uma tarefa por pessoa, do início ao fim, com tempo máximo por tarefa e controle das entregas em uma planilha compartilhada |
 | Comunicação | Havia pouco retorno do time no grupo e o professor pediu mais funcionalidades ponta a ponta | Mantive mensagens de acompanhamento ao longo da semana, levei a situação ao professor e repriorizamos o backlog com a PO (LGPD + uma funcionalidade ponta a ponta) |
-| Pensamento crítico | Na primeira apresentação de CI travei na pergunta do professor sobre o *porquê* do processo | Diagramei o processo do time e justifiquei cada escolha (Git Flow, padrão de commit, automatizar em vez de só combinar); a segunda apresentação foi aprovada |
-| Proatividade | Ninguém se propôs a apresentar a parte de LGPD | Assumi a apresentação e, depois, a implementação do restante dos requisitos de LGPD |
+| Pensamento crítico | Ao restringir a busca da IA aos documentos aprovados, percebi que o índice HNSW do pgvector aplica o filtro só depois de buscar os vizinhos mais próximos, então a busca podia voltar com menos trechos ou vazia | Testei as alternativas antes de escolher: liguei a busca iterativa do pgvector (`relaxed_order`) e refiz a ordem pela similaridade, porque o `strict_order` também resolvia, mas ficou cerca de 10 vezes mais lento no p95 |
+| Proatividade | O botão "Ver documento" das respostas da IA não tinha como abrir o visualizador, porque as fontes não traziam o id do documento | Incluí o `documento_id` nas fontes da resposta dentro da minha tarefa de busca (AKA-51), para o botão funcionar, sem precisar abrir um card novo |
 | Qualidade e revisão | Os devs costumavam enviar muitas alterações de uma vez | Revisei cada PR contra os critérios de aceite do Jira, com a aprovação obrigatória configurada no GitHub antes do merge na `develop` |
 
 ---
