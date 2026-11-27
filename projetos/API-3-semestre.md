@@ -226,5 +226,6 @@ Neste projeto, aprofundei minha experiência em Spring Boot e boas práticas RES
 - **3º Semestre:** Altime — Controle de Ponto e Gestão de Funcionários
 - [4º Semestre: Radarius — Monitoramento e Alerta de Tráfego](API-4-semestre.md)
 - [5º Semestre: Nexus — Plataforma Analítica de Dados de Projetos](API-5-semestre.md)
+- [6º Semestre: AkaVision — Classificador e Consulta Inteligente de Documentos Técnicos](API-6-semestre.md)
 
 [⬅️ Voltar ao Portfólio](../README.md)

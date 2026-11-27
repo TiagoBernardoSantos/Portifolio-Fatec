@@ -27,10 +27,14 @@ Classifiquei meu nível em cada tecnologia usando a **Taxonomia de Bloom adaptad
 
 | Tecnologia / Método | Nível | Classificação | Onde apliquei |
 |---------------------|:-----:|---------------|---------------|
-| Modelagem relacional (DER) | ★★★★ | Sei fazer com autonomia | [API 2](projetos/API-2-semestre.md), [API 5](projetos/API-5-semestre.md) |
+| Modelagem relacional (DER) | ★★★★ | Sei fazer com autonomia | [API 2](projetos/API-2-semestre.md), [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
 | Modelagem dimensional (esquema estrela / DW) | ★★★★ | Sei fazer com autonomia | [API 5](projetos/API-5-semestre.md) |
 | SQL — MySQL | ★★★☆ | Sei fazer com ajuda | [API 2](projetos/API-2-semestre.md), [API 3](projetos/API-3-semestre.md) |
-| SQL — PostgreSQL (DDL, COPY, upsert) | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md) |
+| SQL — PostgreSQL (DDL, COPY, upsert) | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
+| Triggers e funções em PL/pgSQL | ★★★☆ | Sei fazer com ajuda | [API 6](projetos/API-6-semestre.md) |
+| Busca vetorial com pgvector (HNSW) | ★★★☆ | Sei fazer com ajuda | [API 6](projetos/API-6-semestre.md) |
+| LGPD aplicada a sistemas (logs imutáveis, consentimento, exclusão) | ★★★☆ | Sei fazer com ajuda | [API 6](projetos/API-6-semestre.md) |
+| RAG / LLM local com Ollama | ★★☆☆ | Entendi | [API 6](projetos/API-6-semestre.md) |
 | ETL com Python + Polars | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md) |
 | Análise e qualidade de dados | ★★★★ | Sei fazer com autonomia | [API 5](projetos/API-5-semestre.md) |
 | Oracle | ★★☆☆ | Entendi | [API 4](projetos/API-4-semestre.md) |
@@ -39,37 +43,40 @@ Classifiquei meu nível em cada tecnologia usando a **Taxonomia de Bloom adaptad
 
 | Tecnologia / Método | Nível | Classificação | Onde apliquei |
 |---------------------|:-----:|---------------|---------------|
-| Vue.js / Nuxt + TypeScript | ★★★★ | Sei fazer com autonomia | [API 3](projetos/API-3-semestre.md), [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md) |
+| Vue.js / Nuxt + TypeScript | ★★★★ | Sei fazer com autonomia | [API 3](projetos/API-3-semestre.md), [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
 | Dashboards com Chart.js | ★★★★ | Sei fazer com autonomia | [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md) |
-| Consumo de APIs REST (Axios) | ★★★★ | Sei fazer com autonomia | [API 3](projetos/API-3-semestre.md), [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md) |
+| Consumo de APIs REST (Axios) | ★★★★ | Sei fazer com autonomia | [API 3](projetos/API-3-semestre.md), [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
+| Python + Django (API REST, ORM, migrations) | ★★★☆ | Sei fazer com ajuda | [API 6](projetos/API-6-semestre.md) |
 | Java + Spring Boot (API REST, JPA) | ★★★☆ | Sei fazer com ajuda | [API 3](projetos/API-3-semestre.md) |
 | Java + JavaFX | ★★★☆ | Sei fazer com ajuda | [API 2](projetos/API-2-semestre.md) |
 | Testes unitários (Vitest) | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md) |
+| Testes de integração (pytest) | ★★★☆ | Sei fazer com ajuda | [API 6](projetos/API-6-semestre.md) |
 | Go | ★★☆☆ | Entendi | [API 5](projetos/API-5-semestre.md) |
 
 ### 🔧 Infraestrutura, Qualidade e Metodologia
 
 | Tecnologia / Método | Nível | Classificação | Onde apliquei |
 |---------------------|:-----:|---------------|---------------|
-| Git / GitHub (branches, pull requests, commits semânticos) | ★★★★ | Sei fazer com autonomia | Todas as APIs |
-| Scrum (Scrum Master e Dev Team) | ★★★★ | Sei fazer com autonomia | Todas as APIs — Scrum Master na [API 1](projetos/API-1-semestre.md) |
+| Git / GitHub (branches, pull requests, commits semânticos) | ★★★★ | Sei fazer com autonomia | Todas as APIs — defini a estratégia de branch do time na [API 6](projetos/API-6-semestre.md) |
+| Scrum (Scrum Master e Dev Team) | ★★★★ | Sei fazer com autonomia | Todas as APIs — Scrum Master na [API 1](projetos/API-1-semestre.md) e na [API 6](projetos/API-6-semestre.md) |
 | Jira / Trello | ★★★★ | Sei fazer com autonomia | Todas as APIs |
-| Documentação técnica (Markdown) | ★★★★ | Sei fazer com autonomia | [API 3](projetos/API-3-semestre.md), [API 5](projetos/API-5-semestre.md) |
-| GitHub Actions (CI) | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md) |
-| SonarCloud | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md) |
-| Docker / Docker Compose | ★★★☆ | Sei fazer com ajuda | [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md) |
+| Documentação técnica (Markdown) | ★★★★ | Sei fazer com autonomia | [API 3](projetos/API-3-semestre.md), [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
+| GitHub Actions (CI) | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
+| SonarCloud | ★★★☆ | Sei fazer com ajuda | [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
+| Docker / Docker Compose | ★★★☆ | Sei fazer com ajuda | [API 4](projetos/API-4-semestre.md), [API 5](projetos/API-5-semestre.md), [API 6](projetos/API-6-semestre.md) |
 
 ### 🧰 Tecnologias por categoria
 
 | Categoria | Tecnologias |
 |----------|------------|
 | Lógica / Algoritmos | ![Visualg](https://img.shields.io/badge/Visualg-007ACC?style=for-the-badge&logoColor=white) |
+| Dados / IA | ![pgvector](https://img.shields.io/badge/pgvector-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) |
 | Dados / ETL | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white) |
-| Backend | ![Java](https://img.shields.io/badge/Java-red?style=for-the-badge&logo=openjdk&logoColor=white) ![SpringBoot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) |
+| Backend | ![Java](https://img.shields.io/badge/Java-red?style=for-the-badge&logo=openjdk&logoColor=white) ![SpringBoot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) |
 | Frontend | ![Vue](https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white) ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=java&logoColor=white) |
 | Banco de Dados | ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) |
 | Integração | ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white) |
-| Qualidade / CI | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=for-the-badge&logo=sonarcloud&logoColor=white) |
+| Qualidade / CI | ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=for-the-badge&logo=sonarcloud&logoColor=white) |
 | Infraestrutura | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
 | Dev Workflow | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white) |
 | Metodologia | ![Scrum](https://img.shields.io/badge/Scrum-6C63FF?style=for-the-badge) ![Kanban](https://img.shields.io/badge/Kanban-007ACC?style=for-the-badge) |
@@ -151,7 +158,7 @@ Sistema de monitoramento e alerta de tráfego para a Prefeitura de SJC com dashb
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📈 5º Semestre — 2026/1
 **Nexus**
@@ -168,6 +175,25 @@ Plataforma analítica para a SIATT que integra dados de projetos, compras, mater
 **🧩 Meu papel:** Modelagem do DW + pipeline ETL + páginas analíticas + CI e testes
 
 📎 [Ver projeto completo →](projetos/API-5-semestre.md)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 6º Semestre — 2026/2
+**AkaVision**
+
+Classificador e consulta inteligente de documentos técnicos para a Akaer, com IA executada localmente (RAG), respostas com citação da fonte, controle de acesso por sigilo e conformidade com a LGPD.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue.js-42B883?style=flat-square&logo=vuedotjs&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**🧩 Meu papel:** Scrum Master + banco de documentos + visualizador seguro + LGPD (log imutável, auditoria, consentimento e exclusão de conta)
+
+📎 [Ver projeto completo →](projetos/API-6-semestre.md)
 
 </td>
 </tr>

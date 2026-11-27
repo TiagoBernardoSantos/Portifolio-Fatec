@@ -601,5 +601,6 @@ Este foi o projeto mais próximo da área em que quero atuar (dados). Pela prime
 - [3º Semestre: Altime — Controle de Ponto e Gestão de Funcionários](API-3-semestre.md)
 - [4º Semestre: Radarius — Monitoramento e Alerta de Tráfego](API-4-semestre.md)
 - **5º Semestre:** Nexus — Plataforma Analítica de Dados de Projetos
+- [6º Semestre: AkaVision — Classificador e Consulta Inteligente de Documentos Técnicos](API-6-semestre.md)
 
 [⬅️ Voltar ao Portfólio](../README.md)
