@@ -201,6 +201,4 @@ Classificador e consulta inteligente de documentos técnicos para a Akaer, com I
 
 ---
 
-📌 *Este repositório continuará sendo atualizado conforme minha evolução acadêmica.*
-
 ✨ Obrigado por visitar!
