@@ -1,6 +1,6 @@
 # 🚀 API 3º Semestre - 2025/1
 
-🎓 **Parceiro Acadêmico:** FATEC São José dos Campos - Prof. Jessen Vidal
+🏢 **Empresa Parceira:** Altave
 
 🔗 **Repositórios:** [API-3SEM](https://github.com/DenariusData/API-3SEM) (principal) · [Backend](https://github.com/DenariusData/DenariusData-Back) · [Frontend](https://github.com/DenariusData/DenariusData-Front) · [Docs](https://github.com/DenariusData/DenariusData-docs)
 
